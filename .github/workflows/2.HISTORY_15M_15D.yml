@@ -2,8 +2,8 @@
 name: 2.Dynamic Historical 15M (Bulletproof Optimized)
 
 on:
-  schedule:
-    - cron: '33 11 * * 1-5'  # 5. Theek 5:03 PM IST
+  #schedule:
+    #- cron: '33 11 * * 1-5'  # 5. Theek 5:03 PM IST
   workflow_dispatch:
 
 env:
