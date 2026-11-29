@@ -1,10 +1,7 @@
 name: DYNAMIC_ETFS
 
 on:
-  schedule:
-    - cron: '30 19 * * *'  # 1:00 AM IST
-    - cron: '30 0 * * *'   # 6:00 AM IST
-    - cron: '30 2 * * *'   # 8:00 AM IST
+  
   workflow_dispatch: # Manual button
 
 # 🟢 YAHAN APNI DETAILS, FILTERS AUR COLUMNS DAALEIN 🟢
