@@ -1,8 +1,8 @@
 name: 3.Dynamic Historical 1D (Bulletproof Optimized)
 
 on:
-  schedule:
-    - cron: '48 12 * * 1-5'  # 10. Theek 6:18 PM IST
+  #schedule:
+    #- cron: '48 12 * * 1-5'  # 10. Theek 6:18 PM IST
   workflow_dispatch:
 
 env:
