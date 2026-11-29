@@ -1,8 +1,8 @@
 name: Nifty High Beta Filter (Batch Optimized)
 
 on:
-  schedule:
-    - cron: '48 10 * * 1-5'  # 4:18 PM IST
+  #schedule:
+    #- cron: '48 10 * * 1-5'  # 4:18 PM IST
   workflow_dispatch:
 
 env:
