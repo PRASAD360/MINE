@@ -1,8 +1,8 @@
 name: 6.ETFs Historical 1D 6Y(Bulletproof Optimized)
 
 on:
-  schedule:
-    - cron: '48 10 * * 1-5'  # 2. Theek 4:18 PM IST
+  #schedule:
+    #- cron: '48 10 * * 1-5'  # 2. Theek 4:18 PM IST
   workflow_dispatch:
 
 env:
